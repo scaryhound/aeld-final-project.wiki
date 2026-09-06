@@ -46,5 +46,4 @@ Source Code Organization
     Application and Driver code will be hosted in a repository at: [Insert link to your C code repo]
 
 Schedule Page
-
-(https://github.com/users/scaryhound/projects/2/views/1)
+(https://github.com/scaryhound/aeld-final-project.wiki.git)
