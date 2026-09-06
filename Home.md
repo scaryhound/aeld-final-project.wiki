@@ -47,4 +47,4 @@ Source Code Organization
 
 Schedule Page
 
-[Link to your public GitHub Projects Board]
+(https://github.com/users/scaryhound/projects/2/views/1)
