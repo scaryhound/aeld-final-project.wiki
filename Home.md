@@ -46,4 +46,4 @@ Source Code Organization
     Application and Driver code will be hosted in a repository at: https://github.com/scaryhound/its-sensor-driver
 
 Schedule Page
-https://github.com/scaryhound/aeld-final-project/wiki
+https://github.com/scaryhound/aeld-final-project/wiki/Schedule
