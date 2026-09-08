@@ -2,10 +2,22 @@
 
 | Issue | Description | Assignee | Status | Blockers |
 | :--- | :--- | :--- | :--- | :--- |
-| #1 | Initialize Custom Yocto Environment and Meta-Layer | [Your Username] | In Progress | None |
-| #2 | Develop ITS Sensor Kernel Character Driver | [Your Username] | To Do | None |
-| #3 | Integrate Mosquitto MQTT Broker into Yocto | [Your Username] | To Do | Blocked by #1 |
+| #1 | Initialize Custom Yocto Environment and Meta-Layer | scaryhound | Complete | None |
+| #2 | Develop ITS Sensor Kernel Character Driver | scaryhound | Complete | None |
+| #3 | Integrate Mosquitto MQTT Broker into Yocto | scaryhound | Complete | None|
 
-## Sprint 2 & 3 Schedule
-*To be defined upon completion of Sprint 1.*
-(https://github.com/scaryhound/aeld-final-project.wiki.git)
+## Phase Overview
+
+| Phase | Tasks | Status |
+| :--- | :--- | :--- |
+| **Sprint 1** | Repository Infrastructure, Kernel Module Scaffolding, MQTT Broker Integration | **DONE** |
+| **Sprint 2** | User-space Daemon Loop, cJSON Serialization, MQTT Client Publication | **IN PROGRESS** |
+| **Sprint 3** | Integration Testing, Final Verification, Video Demonstration | **TO DO** |
+
+## Sprint 2 Schedule
+
+| Issue | Description | Assignee | Status | Blockers |
+| :--- | :--- | :--- | :--- | :--- |
+| #4 | Develop User Space Data Read Loop | scaryhound | Complete | None |
+| #5 | Implement cJSON Serialization | scaryhound | To Do | #4 |
+| #6 | Integrate MQTT Client in User Space Daemon | scaryhound | To Do | #5 |
