@@ -39,11 +39,11 @@ Shared Material
 N/A
 Source Code Organization
 
-    Main Submission Repository (Documentation/Wiki) will be hosted at: [Insert this repository's URL]
+    Main Submission Repository (Documentation/Wiki) will be hosted at: https://github.com/scaryhound/aeld-final-project/wiki
 
-    Yocto Meta-Layer (meta-its-gateway) will be hosted in a repository at: [Insert link to your new meta layer repo]
+    Yocto Meta-Layer (meta-its-gateway) will be hosted in a repository at: (https://github.com/scaryhound/meta-its-gateway)
 
-    Application and Driver code will be hosted in a repository at: [Insert link to your C code repo]
+    Application and Driver code will be hosted in a repository at: https://github.com/scaryhound/its-sensor-driver
 
 Schedule Page
-(https://github.com/scaryhound/aeld-final-project.wiki.git)
+https://github.com/scaryhound/aeld-final-project/wiki
