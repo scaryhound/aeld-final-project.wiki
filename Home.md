@@ -39,7 +39,7 @@ Shared Material
 N/A
 Source Code Organization
 
-    Main Submission Repository (Documentation/Wiki) will be hosted at: https://github.com/scaryhound/aeld-final-project/wiki
+    Main Submission Repository (Documentation/Wiki) will be hosted at: https://github.com/scaryhound/aeld-final-project
 
     Yocto Meta-Layer (meta-its-gateway) will be hosted in a repository at: (https://github.com/scaryhound/meta-its-gateway)
 
